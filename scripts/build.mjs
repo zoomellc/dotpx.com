@@ -152,7 +152,7 @@ function legal(page, language) {
   <p class="updated">${escape(common.updated)} <time datetime="${data.updated}">${escape(data.updated)}</time></p>
   <p class="lead">${escape(data.lead)}</p>
   <details class="legal-toc"><summary>${escape(common.contents)}</summary><ul>${data.sections.map(section => `<li><a href="#${section.id}">${escape(section.title)}</a></li>`).join('')}</ul></details>
-  ${data.sections.map(section => `<section class="legal-section" id="${section.id}"><h2>${escape(section.title)}</h2>${paragraphs(section.paragraphs)}${section.items?.length ? `<${section.ordered ? 'ol' : 'ul'}>${section.items.map(item => `<li>${escape(item)}</li>`).join('')}</${section.ordered ? 'ol' : 'ul'}>` : ''}${section.links?.length ? `<ul class="legal-links">${section.links.map(link => `<li><a href="${escape(link.href)}">${escape(link.label)}</a></li>`).join('')}</ul>` : ''}</section>`).join('\n')}
+  ${data.sections.map(section => `<section class="legal-section" id="${section.id}">${(section.aliases || []).map(id => `<span id="${escape(id)}"></span>`).join('')}<h2>${escape(section.title)}</h2>${paragraphs(section.paragraphs)}${section.items?.length ? `<${section.ordered ? 'ol' : 'ul'}>${section.items.map(item => `<li>${escape(item)}</li>`).join('')}</${section.ordered ? 'ol' : 'ul'}>` : ''}${section.links?.length ? `<ul class="legal-links">${section.links.map(link => `<li><a href="${escape(link.href)}">${escape(link.label)}</a></li>`).join('')}</ul>` : ''}</section>`).join('\n')}
   </article></main>`;
 }
 

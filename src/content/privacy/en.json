@@ -1,8 +1,8 @@
 {
   "title": "Privacy Policy",
   "description": "How zoome LLC handles user information in its apps.",
-  "lead": "zoome LLC is referred to as the Company in this Privacy Policy. This Policy describes how the Company handles user information including personal information when providing its apps.",
-  "updated": "2026-10-31",
+  "lead": "This Privacy Policy sets out how zoome LLC handles user information across all of its apps. zoome LLC is referred to as the Company. The information actually handled depends on the features and platform and settings of the app you use.",
+  "updated": "2026-11-05",
   "sections": [
     {
       "id": "information-collected",
@@ -22,7 +22,9 @@
     {
       "id": "purposes",
       "title": "2. Purposes of use",
-      "paragraphs": ["The Company uses user information for the following purposes in providing its services."],
+      "paragraphs": [
+        "The Company uses user information for the following purposes in providing its services."
+      ],
       "ordered": true,
       "items": [
         "Providing and maintaining and protecting and improving the service. This includes accepting registrations and verifying identity and recording user settings and processing service fees.",
@@ -49,14 +51,22 @@
         "Where a service uses the applicable Google functionality Google may store cookies on a user's device and accumulate and use user information. The general policy identifies Google as an affiliated party. The links below provide Google's privacy information and its Analytics opt-out tool."
       ],
       "links": [
-        { "label": "Google Privacy Policy", "href": "https://policies.google.com/privacy?hl=en" },
-        { "label": "Google Analytics opt-out", "href": "https://tools.google.com/dlpage/gaoptout" }
+        {
+          "label": "Google Privacy Policy",
+          "href": "https://policies.google.com/privacy?hl=en"
+        },
+        {
+          "label": "Google Analytics opt-out",
+          "href": "https://tools.google.com/dlpage/gaoptout"
+        }
       ]
     },
     {
       "id": "third-parties",
       "title": "5. Provision of personal information to third parties",
-      "paragraphs": ["The Company will not provide personal information contained in user information to a third party including a third party outside Japan without the user's prior consent except in the following circumstances."],
+      "paragraphs": [
+        "The Company will not provide personal information contained in user information to a third party including a third party outside Japan without the user's prior consent except in the following circumstances."
+      ],
       "ordered": true,
       "items": [
         "The Company entrusts a third party with handling all or part of the personal information to the extent necessary to achieve the purpose of use.",
@@ -86,75 +96,107 @@
     {
       "id": "contact",
       "title": "8. Inquiries",
-      "paragraphs": ["Send suggestions or questions or complaints or other inquiries about the handling of user information to the contact below."],
+      "paragraphs": [
+        "Send suggestions or questions or complaints or other inquiries about the handling of user information to the contact below."
+      ],
       "items": [
         "Company name  zoome LLC",
         "Address  3F Shinjuku Seventh Hayama Building 1-36-2 Shinjuku Shinjuku-ku Tokyo 160-0022 Japan",
         "Person responsible for handling user information  Shuhei HAYAMI"
       ],
-      "links": [{ "label": "contact@zoome.co.jp", "href": "mailto:contact@zoome.co.jp" }]
-    },
-    {
-      "id": "ambient",
-      "title": "9. Additional information for ambient",
-      "paragraphs": [
-        "This section describes how the ambient app handles information. The general examples above do not mean that ambient requests payment card or bank account details or location or advertising identifiers. ambient generates sounds on the device and does not use those items for sound playback."
+      "links": [
+        {
+          "label": "contact@zoome.co.jp",
+          "href": "mailto:contact@zoome.co.jp"
+        }
       ]
     },
     {
-      "id": "ambient-purchases",
-      "title": "9-1. ambient purchases",
+      "id": "local-data",
+      "aliases": [
+        "marutosen"
+      ],
+      "title": "9. On-device data and cloud sync",
       "paragraphs": [
-        "ambient uses RevenueCat to check and provide and restore Premium access. RevenueCat assigns an anonymous app user ID. It processes product identifiers and purchase and subscription status and transaction identifiers and technical device and request information.",
-        "The relevant store processes the payment. This is Samsung Galaxy Store for the Galaxy version and Google Play for the Google Play version and Apple App Store for Apple versions. ambient does not request or store full payment card numbers. We use purchase information to provide entitlements and restore purchases and handle purchase support."
-      ]
-    },
-    {
-      "id": "ambient-contact",
-      "title": "9-2. ambient contact requests",
-      "paragraphs": [
-        "When you submit an inquiry through ambient our Form Concierge contact form receives your message. The form uses an anonymous support account so that you can retrieve replies.",
-        "Depending on the platform the submission also includes the device model and manufacturer and operating system and app versions and language and time zone and screen details and form source and Premium status. The form service records the request's IP address and user agent.",
-        "We use this information to respond to inquiries and diagnose problems and prevent abuse. The form is hosted on Cloudflare infrastructure. Cloudflare Turnstile may process network and browser information to check a submission for abuse."
-      ]
-    },
-    {
-      "id": "ambient-retention",
-      "title": "9-3. ambient recipients and retention",
-      "paragraphs": [
-        "RevenueCat receives the anonymous app user ID and purchase information and technical information needed to manage Premium access. The relevant store handles payments and its own transaction records. This includes Samsung Galaxy Store for the Galaxy version.",
-        "Cloudflare processes submitted contact form content and support identifiers and device and request information and any Turnstile verification data to host and protect our Form Concierge service.",
-        "ambient removes on-device inquiry history older than three calendar months when inquiry history is loaded. The anonymous support credential may remain on the device so replies can be retrieved.",
-        "Server-side inquiry messages and replies and associated information have no automatic deletion date. We retain them until we delete them including in response to a verified request where applicable and subject to legal retention duties.",
-        "Purchase and entitlement records are retained as needed to provide access and meet legal obligations. The stores and RevenueCat also apply their own retention rules. Uninstalling ambient does not itself delete information held by these services.",
-        "For access or correction or deletion of information held by us or our service providers use the contact in section 8 or the ambient data deletion instructions below. We verify requests and respond in accordance with applicable law."
+        "Apps store records and settings on the device according to their features. The Company does not collect data that remains only on the device and is not transmitted to us.",
+        "Apps with cloud sync or backup may save the relevant records and images or other data in the user's cloud account. Platform services such as iCloud and CloudKit also apply their own privacy policies.",
+        "You can manage on-device and cloud data through the app or device or cloud service settings. Deleting data on a device may not delete the copy in the cloud."
       ],
       "links": [
-        { "label": "RevenueCat Privacy Policy", "href": "https://www.revenuecat.com/privacy" },
-        { "label": "Samsung privacy information", "href": "https://www.samsung.com/privacy/" },
-        { "label": "Cloudflare Privacy Policy", "href": "https://www.cloudflare.com/privacypolicy/" },
-        { "label": "ambient data deletion instructions", "href": "/en/ambient-data-deletion.html" }
+        {
+          "label": "Apple Privacy Policy",
+          "href": "https://www.apple.com/legal/privacy/"
+        }
       ]
     },
     {
-      "id": "marutosen",
-      "title": "Additional information for Circles & Lines",
+      "id": "purchases",
+      "aliases": [
+        "ambient",
+        "ambient-purchases"
+      ],
+      "title": "10. Purchase information",
       "paragraphs": [
-        "Circles & Lines stores drawing history and settings on the device. It keeps the latest 100 history entries. Premium daily records are stored separately from that history limit. Drawing data includes the drawn points and their dates and measurements and scores. We do not operate a separate server that receives drawing data from the app.",
-        "On iOS Premium daily records sync through the user's private CloudKit database under their iCloud account. History and settings and the current canvas do not sync. Turning off daily recording stops new records but does not stop synchronization of existing daily records.",
-        "Purchases and restoration use Apple StoreKit on iOS and Google Play Billing on Android. The stores process purchases under their own policies. Circles & Lines does not use RevenueCat.",
-        "Circles & Lines does not use analytics SDKs. Its Android version does not include advertising SDKs and disables app backup. Its iOS privacy manifest declares no tracking and no collected data types. These app declarations do not prevent Apple or Google from processing information for their store and platform services.",
-        "The Japanese first-use guidance on iOS downloads its font from Apple. This download connects to Apple's service.",
-        "For questions about data or deletion use the contact in section 8. Data stored in iCloud and store transaction records are also subject to the respective platform's policies."
+        "Where an app offers in-app purchases the applicable store processes payments. Stores such as Apple App Store and Google Play and Samsung Galaxy Store handle billing information and transaction records under their own policies. Our apps do not receive full payment card numbers for store payments.",
+        "The Company handles information such as product identifiers and purchase or subscription status and transaction identifiers to provide purchased features and verify or restore purchases and provide purchase-related support.",
+        "In apps that use RevenueCat the service assigns an anonymous app user ID and processes purchase information and technical device and request information. The RevenueCat explanation does not apply to apps that use store purchase features directly."
       ],
       "links": [
-        { "label": "Apple Privacy Policy", "href": "https://www.apple.com/legal/privacy/" },
-        { "label": "Google Privacy Policy", "href": "https://policies.google.com/privacy?hl=en" }
+        {
+          "label": "RevenueCat Privacy Policy",
+          "href": "https://www.revenuecat.com/privacy"
+        },
+        {
+          "label": "Google Privacy Policy",
+          "href": "https://policies.google.com/privacy?hl=en"
+        },
+        {
+          "label": "Samsung privacy information",
+          "href": "https://www.samsung.com/privacy/"
+        }
+      ]
+    },
+    {
+      "id": "support-inquiries",
+      "aliases": [
+        "ambient-contact"
+      ],
+      "title": "11. Support inquiries from apps",
+      "paragraphs": [
+        "The Company handles inquiry messages and information submitted by users to respond to inquiries and diagnose problems and prevent abuse. For email inquiries we use the sender's email address to reply.",
+        "In apps that use Form Concierge the contact form receives the message and any attachments. An anonymous support account may be used so the user can view replies.",
+        "Depending on the form and platform the submission also includes information such as device model and manufacturer and operating system and app versions and language and time zone and screen details and form source and purchase status. The form service records the request's IP address and user agent.",
+        "Form Concierge runs on Cloudflare infrastructure. Cloudflare processes submitted content and support identifiers and device and request information to host and protect the form. Forms that use Cloudflare Turnstile may process network and browser information when checking a submission for abuse."
+      ],
+      "links": [
+        {
+          "label": "Cloudflare Privacy Policy",
+          "href": "https://www.cloudflare.com/privacypolicy/"
+        }
+      ]
+    },
+    {
+      "id": "retention-and-deletion",
+      "aliases": [
+        "ambient-retention"
+      ],
+      "title": "12. Retention and deletion",
+      "paragraphs": [
+        "Retention periods and deletion methods for on-device records and settings and inquiry history depend on the app's features. Removing local history does not request deletion of server-side data.",
+        "Form Concierge inquiry messages and replies and related server-side information have no automatic deletion date. They remain until the Company deletes them including in response to an applicable verified request and subject to legal retention duties.",
+        "Purchase and entitlement records remain as needed to provide purchased features and meet legal obligations. Stores and purchase management services also apply their own retention rules. Uninstalling an app does not itself delete data held by these services.",
+        "To request access or correction or deletion of information held by us or our service providers contact the address in section 8 and identify the app and the relevant data. We verify requests and respond in accordance with applicable law."
+      ],
+      "links": [
+        {
+          "label": "App data deletion instructions",
+          "href": "/en/ambient-data-deletion.html"
+        }
       ]
     },
     {
       "id": "amendments",
-      "title": "10. Changes to this Privacy Policy",
+      "title": "13. Amendments to this Privacy Policy",
       "paragraphs": [
         "The Company may amend this Policy as necessary. If an amendment requires user consent under applicable law then the amended Policy applies only to users who have consented in the manner specified by the Company. The Company will announce the content and effective time of an amendment on its website or by another appropriate method or notify users."
       ]

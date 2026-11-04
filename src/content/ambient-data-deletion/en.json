@@ -1,20 +1,23 @@
 {
-  "title": "ambient data deletion request",
-  "description": "How to request deletion of ambient support inquiries and purchase records held by zoome LLC.",
-  "lead": "ambient is provided by zoome LLC. This page covers ambient including the Galaxy Store edition with package name com.dotpx.ambient.galaxy.",
-  "updated": "2026-10-31",
+  "title": "App data deletion request",
+  "description": "How to request deletion of user information for apps provided by zoome LLC.",
+  "lead": "These instructions apply to all apps provided by zoome LLC. Identify the app when requesting deletion.",
+  "updated": "2026-11-05",
   "sections": [
     {
       "id": "request",
       "title": "How to request deletion",
       "ordered": true,
       "items": [
-        "Email contact@zoome.co.jp with the subject “ambient data deletion request”. You can send your request in English or Japanese.",
-        "Tell us whether you want support inquiries or Premium purchase records under our control or both deleted. Include the app edition you used such as Galaxy Store or Google Play or Apple App Store.",
+        "Email contact@zoome.co.jp with the subject “App data deletion request”. You can send your request in English or Japanese.",
+        "Include the app name and platform or store and the data you want deleted. You can request deletion of support inquiries and purchase records under our control or other information we hold.",
         "For an anonymous support inquiry include its approximate submission date and topic. For a purchase request include the approximate purchase date and store order ID if available. Do not send passwords or support session tokens or full payment card numbers."
       ],
       "links": [
-        { "label": "Email a deletion request", "href": "mailto:contact@zoome.co.jp?subject=ambient%20data%20deletion%20request" }
+        {
+          "label": "Email a deletion request",
+          "href": "mailto:contact@zoome.co.jp?subject=App%20data%20deletion%20request"
+        }
       ]
     },
     {
@@ -28,16 +31,24 @@
       "id": "support-inquiries",
       "title": "Support inquiries",
       "paragraphs": [
-        "After verification we delete matching messages and answers and administrator replies on our Form Concierge service unless the law requires retention. This includes the IP address and user agent and device details stored with those submissions.",
+        "After verification we delete the matching inquiry messages and replies and related information we hold unless the law requires retention. For Form Concierge submissions this includes the IP address and user agent and device details stored with the inquiry.",
         "We also remove the associated anonymous support account when it is no longer needed for other inquiries."
       ]
     },
     {
       "id": "premium-purchases",
-      "title": "Premium purchases",
+      "title": "Purchase records",
       "paragraphs": [
-        "We use RevenueCat to manage anonymous app user IDs and transaction information and entitlements. After verification we delete records under our control where legally permitted.",
-        "Some information may need to remain while an entitlement is active or to meet legal obligations. Removing purchase data may affect Premium restoration. We will explain this before deleting information needed for access."
+        "Apps that use RevenueCat manage anonymous app user IDs and transaction information and entitlements through that service. Other apps use the relevant store purchase features. After verification we delete records under our control where legally permitted.",
+        "Some information may need to remain while an entitlement is active or to meet legal obligations. Removing purchase data may affect restoration of purchased features. We will explain this before deleting information needed for access."
+      ]
+    },
+    {
+      "id": "local-and-cloud-data",
+      "title": "On-device and cloud data",
+      "paragraphs": [
+        "We cannot delete records or settings that remain only on your device and are not sent to us. Delete them through the app or device settings.",
+        "Manage information in your own cloud account such as iCloud through the relevant app or cloud service settings. Removing local data or uninstalling the app may not delete cloud data."
       ]
     },
     {
@@ -51,13 +62,16 @@
       "id": "retention",
       "title": "Retention",
       "paragraphs": [
-        "ambient removes on-device inquiry history older than three calendar months when inquiry history is loaded. The anonymous support credential may remain on the device so replies can be retrieved.",
-        "Server-side support submissions and related information have no automatic deletion date. They remain until we delete them including after an applicable verified request and subject to legal retention duties.",
-        "Purchase and entitlement records remain as needed to provide access and meet legal obligations. Stores and RevenueCat apply their own retention rules. Uninstalling ambient does not request deletion of server-side data.",
-        "The Privacy Policy explains how ambient collects and shares information."
+        "Retention periods and deletion methods for on-device records and inquiry history depend on the app's features. Removing local history does not request deletion of server-side data.",
+        "Form Concierge server-side support submissions and related information have no automatic deletion date. They remain until we delete them including after an applicable verified request and subject to legal retention duties.",
+        "Purchase and entitlement records remain as needed to provide purchased features and meet legal obligations. Stores and purchase management services apply their own retention rules. Uninstalling an app does not request deletion of server-side data.",
+        "The shared Privacy Policy explains how information is collected and shared in our apps."
       ],
       "links": [
-        { "label": "Privacy Policy for ambient", "href": "/en/privacy_policy.html#ambient" }
+        {
+          "label": "Privacy Policy",
+          "href": "/en/privacy_policy.html"
+        }
       ]
     }
   ]
