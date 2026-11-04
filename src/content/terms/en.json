@@ -1,0 +1,165 @@
+{
+  "title": "Terms of Service",
+  "description": "Terms governing the services provided by zoome LLC and the rights and obligations of their users.",
+  "lead": "These Terms of Service set out the conditions for providing the Service and the rights and obligations between zoome LLC and its users. Read the entire Terms and agree to them before using the Service.",
+  "updated": "2026-10-31",
+  "sections": [
+    {
+      "id": "scope",
+      "title": "Article 1. Scope",
+      "ordered": true,
+      "items": [
+        "These Terms set out the conditions for providing the Service and the rights and obligations between the Company and Users. They apply to all aspects of the relationship between the Company and Users in connection with the Service.",
+        "Any rules for using the Service on its Settings page are referred to as the Rules and form an integral part of these Terms.",
+        "If these Terms conflict with the Rules or with any other description of the Service outside these Terms then these Terms prevail."
+      ]
+    },
+    {
+      "id": "definitions",
+      "title": "Article 2. Definitions",
+      "paragraphs": ["The following definitions apply to these Terms."],
+      "ordered": true,
+      "items": [
+        "Service Agreement means the agreement for use of the Service entered into between the Company and a User under these Terms.",
+        "IP Rights means copyrights and patents and utility model rights and design rights and trademark rights and other intellectual property rights. This includes rights to obtain or apply for those rights.",
+        "Posted Data means any content posted or otherwise transmitted by a User through the Service. This includes text and images and animation and other data.",
+        "Company means zoome LLC.",
+        "Website means the website operated by the Company under the domain dotpx.com. If its domain name or content changes for any reason then the definition includes the changed website.",
+        "User means any person or entity using the Service.",
+        "Service means any service provided by the Company to which these Terms apply. This includes the service after it is renamed or modified for any reason."
+      ]
+    },
+    {
+      "id": "fees",
+      "title": "Article 3. Fees and Payment Conditions",
+      "ordered": true,
+      "items": [
+        "In consideration for using the Service the User shall pay the fees separately prescribed by the Company and shown in the Service under the payment conditions designated by the Company. This does not apply to use within the scope that the Company determines to be free of charge.",
+        "If the User fails to pay those fees when due then the User shall pay a late payment penalty at an annual rate of 14.6%."
+      ]
+    },
+    {
+      "id": "prohibited-actions",
+      "title": "Article 4. Prohibited Actions",
+      "paragraphs": ["When using the Service the User must not engage in any of the following acts or any act that the Company determines falls within them."],
+      "ordered": true,
+      "items": [
+        "Acts that violate laws or regulations or are associated with criminal activity.",
+        "Acts that defraud or threaten the Company or other Users or other third parties.",
+        "Acts against public order and good morals.",
+        "Acts that infringe the IP Rights or portrait rights or privacy rights or reputation or other rights or interests of the Company or other Users or other third parties.",
+        "Transmitting through the Service to other Users information or data that falls within or that the Company determines falls within any of the following categories. Excessively violent or cruel content. Computer viruses or other harmful computer programs. Content that harms the reputation or credit of the Company or other Users or other third parties. Excessively indecent content. Content that encourages discrimination or suicide or self-harm or drug abuse. Antisocial content. Content intended for distribution to third parties such as chain messages. Content that causes discomfort to third parties.",
+        "Acts that place an excessive burden on the network or systems of the Service.",
+        "Reverse engineering or otherwise analyzing software or other systems provided by the Company.",
+        "Acts likely to interrupt operation of the Service.",
+        "Improperly accessing the network or systems of the Company.",
+        "Impersonating a third party.",
+        "Using the user ID or password of another User of the Service.",
+        "Commercial exploitation or advertising or solicitation or marketing through the Service without the Company's prior consent.",
+        "Collecting information about other Users of the Service.",
+        "Acts that cause disadvantage or harm or discomfort to other Users of the Service or other third parties.",
+        "Acts that violate the Rules.",
+        "Providing benefits to antisocial forces.",
+        "Acts intended to meet previously unacquainted persons of the opposite sex.",
+        "Directly or indirectly causing or facilitating any act described in items 1 through 17 above.",
+        "Attempting any act described in items 1 through 18 above.",
+        "Other acts that the Company deems inappropriate."
+      ]
+    },
+    {
+      "id": "suspension",
+      "title": "Article 5. Suspension of Service",
+      "paragraphs": ["The Company may suspend or discontinue all or part of the Service without advance notice to the User in any of the following circumstances."],
+      "ordered": true,
+      "items": [
+        "Urgent inspection or maintenance of the computer systems for the Service is necessary.",
+        "The Company cannot provide the Service because of computer or communication line errors or incorrect operation or excessive access or unauthorized access or hacking or similar events.",
+        "The Company cannot provide the Service because of force majeure. This includes earthquakes and lightning and fire and storm or flood damage and power outages and other natural disasters.",
+        "The Company determines that suspension or discontinuance is necessary for other reasons."
+      ]
+    },
+    {
+      "id": "rights",
+      "title": "Article 6. Ownership of Rights",
+      "ordered": true,
+      "items": [
+        "All IP Rights relating to the Website and the Service are reserved by the Company or its licensors. Nothing in these Terms grants the User a license to IP Rights relating to the Website or the Service that are owned by the Company or its licensors.",
+        "The User represents and warrants to the Company that the User has lawful rights to post or otherwise transmit the Posted Data and that the Posted Data does not infringe any third party's rights.",
+        "The User grants the Company a worldwide non-exclusive royalty-free license that may be sublicensed and transferred to use and reproduce and distribute and create derivative works from and display and execute the Posted Data. The User also grants other Users a non-exclusive license to use and reproduce and distribute and create derivative works from and display and execute the Posted Data that the User posts or otherwise transmits through the Service.",
+        "The User agrees not to exercise moral rights against the Company or any person to whom the Company has transferred or granted the relevant rights."
+      ]
+    },
+    {
+      "id": "changes-to-service",
+      "title": "Article 7. Modification and Termination of Service",
+      "ordered": true,
+      "items": [
+        "The Company may modify or terminate the Service at any time in its discretion.",
+        "The Company will give the User advance notice of an intended termination of the Service."
+      ]
+    },
+    {
+      "id": "disclaimer",
+      "title": "Article 8. Disclaimer and Waiver of Warranties",
+      "ordered": true,
+      "items": [
+        "The Company makes no express or implied warranty that the Service is suitable for a particular purpose contemplated by the User. It does not warrant that the Service has expected functions or commercial value or accuracy or usefulness. It does not warrant that the User's use of the Service complies with laws or regulations or the internal rules of industry organizations applicable to the User. It does not warrant that the Service will be free of interruption or defects.",
+        "The Company's liability for damages incurred by the User in connection with the Service shall not exceed the consideration paid by the User to the Company during the immediately preceding 12 months. The Company shall not be liable for incidental or indirect or special or future damages or lost profits under any circumstances.",
+        "The User shall address and resolve at the User's own responsibility any transactions or communications or disputes with other Users or third parties in connection with the Service or the Website."
+      ]
+    },
+    {
+      "id": "confidentiality",
+      "title": "Article 9. Confidentiality",
+      "paragraphs": ["Unless the Company gives prior written approval the User shall keep confidential all non-public information disclosed by the Company to the User in connection with the Service that the Company designates as confidential when disclosing it."]
+    },
+    {
+      "id": "user-information",
+      "title": "Article 10. Treatment of User Information",
+      "ordered": true,
+      "items": [
+        "The Company handles User information in accordance with its separately established Privacy Policy. The User agrees to the handling of User information under that policy.",
+        "The Company may use or publish information or data provided by the User as statistical information in a form that cannot identify an individual at its sole discretion. The User shall not object to that use or publication."
+      ],
+      "links": [{ "label": "Privacy Policy", "href": "/en/privacy_policy.html" }]
+    },
+    {
+      "id": "amendment",
+      "title": "Article 11. Amendment",
+      "paragraphs": ["The Company may amend these Terms when it considers an amendment necessary. The Company will announce the content and effective time of an amendment on the Website or by another appropriate method or notify the User. If applicable law requires the User's consent to an amendment then the Company will obtain that consent by a method specified by the Company."]
+    },
+    {
+      "id": "notice",
+      "title": "Article 12. Notice",
+      "ordered": true,
+      "items": [
+        "Communications and notices between the User and the Company shall follow the procedures specified by the Company. This includes inquiries about the Service and notices about amendments to these Terms.",
+        "A communication or notice from the Company addressed to the email address included in a User's registration information shall be deemed received by that User."
+      ]
+    },
+    {
+      "id": "assignment",
+      "title": "Article 13. Assignment",
+      "ordered": true,
+      "items": [
+        "The User shall not assign or transfer or grant a security interest in or otherwise dispose of the Service Agreement or any rights or obligations under these Terms without the Company's prior written consent.",
+        "If the Company transfers the business relating to the Service to a third party then the Company may transfer the Service Agreement and its rights and obligations under these Terms and the User's registration information and other User information to that third party as part of the transfer. The User agrees to such a transfer in advance. Business transfer includes a company split and any other form of transfer of the business as well as an ordinary business transfer."
+      ]
+    },
+    {
+      "id": "severability",
+      "title": "Article 14. Severability",
+      "paragraphs": ["If any provision or part of these Terms is held invalid or unenforceable under the Consumer Contract Act of Japan or other laws or regulations then the remaining provisions and the remaining valid parts of that provision shall remain in full force and effect."]
+    },
+    {
+      "id": "governing-law",
+      "title": "Article 15. Governing Law and Jurisdiction",
+      "ordered": true,
+      "items": [
+        "These Terms are governed by Japanese law without regard to conflict of laws principles.",
+        "The Tokyo District Court of Japan shall have exclusive jurisdiction in the first instance over any dispute arising out of or in connection with these Terms or the Service Agreement.",
+        "These Terms are executed in Japanese. The Japanese text governs. Any translation into another language is for reference only and does not bind the parties."
+      ]
+    }
+  ]
+}
