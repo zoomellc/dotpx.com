@@ -1,0 +1,28 @@
+{
+  "title": "ambient",
+  "description": "Evolving rain and wind and wave and fire sounds with gently flowing colors. Listen on your phone or computer or directly in your browser.",
+  "tagline": "A quiet moment with ambient sound",
+  "lead": "Rain and wind and waves and fire gently change as you listen. Watch the colors flow when it is time to focus or take a break.",
+  "platforms": ["iOS", "Android", "macOS", "Windows", "Ubuntu", "Web"],
+  "features": [
+    {
+      "title": "Sound generated on your device",
+      "text": "Rain and wind and wave and fire sounds are synthesized on your device and evolve as you listen."
+    },
+    {
+      "title": "Flowing color alongside sound",
+      "text": "Watch gently flowing colors and ripples alongside the sound."
+    },
+    {
+      "title": "On the devices you use",
+      "text": "Listen on your phone or computer or directly in your browser."
+    }
+  ],
+  "stores": [
+    { "label": "App Store", "href": "https://apps.apple.com/app/ambient/id6801584193" },
+    { "label": "Google Play", "href": "https://play.google.com/store/apps/details?id=com.dotpx.ambient&hl=en" },
+    { "label": "Microsoft Store", "href": "https://apps.microsoft.com/detail/9nj18gds3ckz?hl=en-US" },
+    { "label": "Snap Store", "href": "https://snapcraft.io/ambient-dotpx" }
+  ],
+  "web": { "label": "Open the web app", "href": "https://ambient.dotpx.com/" }
+}

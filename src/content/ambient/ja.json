@@ -1,0 +1,28 @@
+{
+  "title": "ambient",
+  "description": "雨や風や波や火の音と穏やかな色の流れを楽しむアプリ。スマートフォンとPCとブラウザーで使えます。",
+  "tagline": "穏やかな音でひと息つく",
+  "lead": "雨や風や波や火の音が少しずつ変わっていきます。流れる色を眺めながら集中したいときや休みたいときに。",
+  "platforms": ["iOS", "Android", "macOS", "Windows", "Ubuntu", "Web"],
+  "features": [
+    {
+      "title": "端末で生まれる音",
+      "text": "雨や風や波や火の音を端末内で生成します。音は少しずつ変化していきます。"
+    },
+    {
+      "title": "音とともに流れる色",
+      "text": "穏やかな色の流れや波紋を音と一緒に楽しめます。"
+    },
+    {
+      "title": "いつもの端末で",
+      "text": "スマートフォンとPCに加えてブラウザーでも利用できます。"
+    }
+  ],
+  "stores": [
+    { "label": "App Store", "href": "https://apps.apple.com/app/ambient/id6801584193" },
+    { "label": "Google Play", "href": "https://play.google.com/store/apps/details?id=com.dotpx.ambient&hl=ja" },
+    { "label": "Microsoft Store", "href": "https://apps.microsoft.com/detail/9nj18gds3ckz?hl=ja-JP" },
+    { "label": "Snap Store", "href": "https://snapcraft.io/ambient-dotpx" }
+  ],
+  "web": { "label": "Web版を開く", "href": "https://ambient.dotpx.com/" }
+}

@@ -1,0 +1,25 @@
+{
+  "title": "鳥日記",
+  "description": "愛鳥の毎日を記録するお世話アプリ。体重や食事の記録と写真付きの日記をまとめられます。",
+  "tagline": "愛鳥との毎日を記録する",
+  "lead": "毎日のお世話と体重の変化を手元に。写真付きの日記と一緒に愛鳥との暮らしを振り返れます。",
+  "platforms": ["iOS", "Android"],
+  "features": [
+    {
+      "title": "毎日のお世話を記録",
+      "text": "食事や水分のほか掃除や投薬などのお世話を記録できます。"
+    },
+    {
+      "title": "体重の変化をグラフで確認",
+      "text": "日々の体重を記録して変化をグラフで振り返れます。"
+    },
+    {
+      "title": "日記に写真を添える",
+      "text": "その日の出来事を写真付きの日記に残せます。"
+    }
+  ],
+  "stores": [
+    {"label": "App Store", "href": "https://apps.apple.com/jp/app/id6747075083"},
+    {"label": "Google Play", "href": "https://play.google.com/store/apps/details?id=com.dotpx.birdcarediary&hl=ja"}
+  ]
+}

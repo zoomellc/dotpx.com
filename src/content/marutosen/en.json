@@ -1,0 +1,25 @@
+{
+  "title": "Circles & Lines",
+  "description": "Draw circles and straight lines to measure their accuracy. Automatic shape recognition keeps the focus on practice.",
+  "tagline": "Draw a shape. See its accuracy.",
+  "lead": "Draw a circle or a straight line with your finger to see how accurate it is. The app recognizes the shape automatically.",
+  "platforms": ["iOS", "Android"],
+  "features": [
+    {
+      "title": "Automatic shape recognition",
+      "text": "Each stroke is recognized as a circle or a line and scored for accuracy."
+    },
+    {
+      "title": "Keep a drawing history",
+      "text": "Your latest 100 drawings are saved on your device so you can look back at their accuracy."
+    },
+    {
+      "title": "Daily records and charts",
+      "text": "A one-time premium purchase adds a calendar and charts. On iOS it also includes iCloud sync for daily records."
+    }
+  ],
+  "stores": [
+    {"label": "App Store", "href": "https://apps.apple.com/us/app/id6821527046"},
+    {"label": "Google Play", "href": "https://play.google.com/store/apps/details?id=com.dotpx.marutosen&hl=en"}
+  ]
+}

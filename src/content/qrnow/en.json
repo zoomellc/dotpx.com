@@ -1,0 +1,20 @@
+{
+  "title": "QRNow",
+  "description": "Turn links and text into QR codes from the iOS share menu. Share with someone nearby without opening another app.",
+  "tagline": "Share with someone beside you",
+  "lead": "Turn a link or a piece of text into a QR code. Choose QRNow from the share menu and let someone scan it.",
+  "platforms": ["iOS"],
+  "features": [
+    {
+      "title": "Use the share menu",
+      "text": "Create a QR code directly from the share menu without opening the app first."
+    },
+    {
+      "title": "Share links and text",
+      "text": "Turn selected text and App Store links into QR codes for someone nearby."
+    }
+  ],
+  "stores": [
+    {"label": "App Store", "href": "https://apps.apple.com/us/app/id6747616623"}
+  ]
+}

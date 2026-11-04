@@ -1,0 +1,19 @@
+{
+  "language": "Language",
+  "siteInformation": "Site information",
+  "skip": "Skip to content",
+  "home": "Home",
+  "projects": "Apps",
+  "details": "Learn more",
+  "back": "All apps",
+  "download": "Download",
+  "features": "What you can do",
+  "privacy": "Privacy Policy",
+  "terms": "Terms of Service",
+  "company": "Company",
+  "updated": "Last updated",
+  "contents": "Contents",
+  "ambientDeletion": "ambient data deletion",
+  "notFoundTitle": "Page not found",
+  "notFoundDescription": "Check the address or find what you need on the home page."
+}

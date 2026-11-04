@@ -1,0 +1,25 @@
+{
+  "title": "草木帖",
+  "description": "植物のお世話と成長を残す日記アプリ。水やりや肥料の記録と写真付きの日記をまとめて管理できます。",
+  "tagline": "植物と過ごす日々を残す",
+  "lead": "水をあげた日も新しい葉が出た日も。毎日のお世話と小さな変化をひとつの日記に残せます。",
+  "platforms": ["iOS", "Android"],
+  "features": [
+    {
+      "title": "お世話をひと押しで記録",
+      "text": "水やりや肥料をあげた日をワンタップで記録できます。"
+    },
+    {
+      "title": "カレンダーで振り返る",
+      "text": "お世話の記録を日付ごとに確認。水やりや肥料の間隔も変更できます。"
+    },
+    {
+      "title": "成長を写真に残す",
+      "text": "写真付きの日記で植物の変化を残せます。"
+    }
+  ],
+  "stores": [
+    {"label": "App Store", "href": "https://apps.apple.com/jp/app/id6743403963"},
+    {"label": "Google Play", "href": "https://play.google.com/store/apps/details?id=com.dotpx.plantdiary&hl=ja"}
+  ]
+}

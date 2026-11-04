@@ -1,0 +1,25 @@
+{
+  "title": "Chemical memo",
+  "description": "Notes for chemistry experiments with molecular weight calculations and photos. Available on iOS and Android.",
+  "tagline": "A notebook beside your experiment",
+  "lead": "Keep experimental methods and measurements close at hand. Bring chemical formulas and photos together in your notes.",
+  "platforms": ["iOS", "Android"],
+  "features": [
+    {
+      "title": "Calculate molecular weights",
+      "text": "Enter a chemical formula to calculate its molecular weight automatically."
+    },
+    {
+      "title": "Add photos",
+      "text": "Attach photos of measurements and experimental methods to your notes."
+    },
+    {
+      "title": "Work offline",
+      "text": "Take notes even in laboratories with poor reception."
+    }
+  ],
+  "stores": [
+    {"label": "App Store", "href": "https://apps.apple.com/us/app/id6457261727"},
+    {"label": "Google Play", "href": "https://play.google.com/store/apps/details?id=com.dotpx.chemicalmemo&hl=en"}
+  ]
+}

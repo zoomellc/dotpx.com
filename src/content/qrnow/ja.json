@@ -1,0 +1,20 @@
+{
+  "title": "今すぐQR",
+  "description": "リンクやテキストをQRコードですぐに共有。iOSの共有メニューから使えるアプリです。",
+  "tagline": "となりの人にすぐ共有",
+  "lead": "共有したいリンクやテキストをQRコードに。共有メニューから今すぐQRを選ぶだけで使えます。",
+  "platforms": ["iOS"],
+  "features": [
+    {
+      "title": "共有メニューから使える",
+      "text": "アプリを開き直さずに共有メニューからQRコードを作成できます。"
+    },
+    {
+      "title": "リンクもテキストも",
+      "text": "選択したテキストやApp StoreのアプリリンクをQRコードで共有できます。"
+    }
+  ],
+  "stores": [
+    {"label": "App Store", "href": "https://apps.apple.com/jp/app/id6747616623"}
+  ]
+}

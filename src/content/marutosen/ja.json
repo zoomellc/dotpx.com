@@ -1,0 +1,25 @@
+{
+  "title": "丸と線",
+  "description": "円と直線を描いて精度を測るアプリ。形を自動判定して日々の練習を記録できます。",
+  "tagline": "描いて測る。ただそれだけ",
+  "lead": "指で円や直線を描くと精度を表示。形は自動で判定するので描くことに集中できます。",
+  "platforms": ["iOS", "Android"],
+  "features": [
+    {
+      "title": "円と線を自動判定",
+      "text": "一筆ごとに形を判定して正円率や直線率を表示します。"
+    },
+    {
+      "title": "履歴を残す",
+      "text": "最新100件の描画履歴を端末に保存。日々の精度を見返せます。"
+    },
+    {
+      "title": "日別の記録とグラフ",
+      "text": "買い切りのプレミアムでカレンダー記録とグラフを利用できます。iOS版では日別記録のiCloud同期にも対応します。"
+    }
+  ],
+  "stores": [
+    {"label": "App Store", "href": "https://apps.apple.com/jp/app/id6821527046"},
+    {"label": "Google Play", "href": "https://play.google.com/store/apps/details?id=com.dotpx.marutosen&hl=ja"}
+  ]
+}

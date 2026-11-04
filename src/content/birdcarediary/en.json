@@ -1,0 +1,25 @@
+{
+  "title": "Birdie Diary",
+  "description": "A daily care diary for your bird. Keep weight and food records alongside diary entries and photos.",
+  "tagline": "A daily record of life with your bird",
+  "lead": "Keep daily care and changes in weight close at hand. Look back on life with your bird through notes and photos.",
+  "platforms": ["iOS", "Android"],
+  "features": [
+    {
+      "title": "Log daily care",
+      "text": "Record food and water intake along with care such as cleaning and medication."
+    },
+    {
+      "title": "Follow weight changes",
+      "text": "Record your bird's weight and review changes on a graph."
+    },
+    {
+      "title": "Add photos to your diary",
+      "text": "Keep notes and photos of each day's moments together."
+    }
+  ],
+  "stores": [
+    {"label": "App Store", "href": "https://apps.apple.com/us/app/id6747075083"},
+    {"label": "Google Play", "href": "https://play.google.com/store/apps/details?id=com.dotpx.birdcarediary&hl=en"}
+  ]
+}

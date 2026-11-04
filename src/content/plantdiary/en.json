@@ -1,0 +1,25 @@
+{
+  "title": "Plant Diary",
+  "description": "A diary for plant care and growth. Keep watering and fertilizing records alongside notes and photos.",
+  "tagline": "Keep a record of growing things",
+  "lead": "From watering days to a new leaf. Keep everyday care and small changes together in your plant diary.",
+  "platforms": ["iOS", "Android"],
+  "features": [
+    {
+      "title": "Record care with a tap",
+      "text": "Log the days you water and fertilize your plants with a single tap."
+    },
+    {
+      "title": "Look back on a calendar",
+      "text": "Review care records by date and adjust watering and fertilizing intervals."
+    },
+    {
+      "title": "Keep photos of growth",
+      "text": "Add photos to diary entries to record how your plants change."
+    }
+  ],
+  "stores": [
+    {"label": "App Store", "href": "https://apps.apple.com/us/app/id6743403963"},
+    {"label": "Google Play", "href": "https://play.google.com/store/apps/details?id=com.dotpx.plantdiary&hl=en"}
+  ]
+}

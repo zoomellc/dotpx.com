@@ -1,0 +1,26 @@
+{
+  "title": "issho",
+  "description": "Keep a record of time spent with your partner or family or friends. issho connects your phones over Bluetooth. Supports iOS and Android.",
+  "tagline": "Keep the time you spend together",
+  "lead": "Record time together over Bluetooth and look back on days with your partner or family or friends. Works between iPhone and Android too. The app interface is in Japanese.",
+  "platforms": ["iOS", "Android"],
+  "appLanguages": ["ja"],
+  "features": [
+    {
+      "title": "Record time together",
+      "text": "When paired phones recognize each other over Bluetooth the app records the time you spend together."
+    },
+    {
+      "title": "Look back on your days",
+      "text": "See daily totals and time spent together in the calendar. Explore your shared history with charts."
+    },
+    {
+      "title": "Share memories with your cats",
+      "text": "Turn a month or a year of memories into an image with your pixel cats. Add a few words before sharing."
+    }
+  ],
+  "stores": [
+    { "label": "App Store", "href": "https://apps.apple.com/us/app/issho/id6827633435" },
+    { "label": "Google Play", "href": "https://play.google.com/store/apps/details?id=com.dotpx.issho" }
+  ]
+}

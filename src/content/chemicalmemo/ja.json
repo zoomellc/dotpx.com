@@ -1,0 +1,25 @@
+{
+  "title": "Chemical memo",
+  "description": "化学実験のためのメモアプリ。化学式からの分子量計算と写真の記録に対応します。",
+  "tagline": "実験のそばに置くメモ",
+  "lead": "実験の手順や測定結果を手元に残す。化学式と写真をひとつのメモにまとめられます。",
+  "platforms": ["iOS", "Android"],
+  "features": [
+    {
+      "title": "化学式から計算",
+      "text": "入力した化学式から分子量を自動計算します。"
+    },
+    {
+      "title": "写真も一緒に記録",
+      "text": "測定データや実験方法の写真をメモに添えられます。"
+    },
+    {
+      "title": "オフラインで使える",
+      "text": "電波が届きにくい実験室でもメモを作成できます。"
+    }
+  ],
+  "stores": [
+    {"label": "App Store", "href": "https://apps.apple.com/jp/app/id6457261727"},
+    {"label": "Google Play", "href": "https://play.google.com/store/apps/details?id=com.dotpx.chemicalmemo&hl=ja"}
+  ]
+}
