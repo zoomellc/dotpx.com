@@ -2,9 +2,8 @@
   "title": "issho",
   "description": "恋人や家族や友達と一緒に過ごす時間を記録するアプリ。Bluetoothでふたりのスマホをつなぎます。iOSとAndroidに対応。",
   "tagline": "ふたりで過ごす時間を残す",
-  "lead": "一緒にいる時間をBluetoothで記録。恋人や家族や友達との日々を振り返れます。iPhoneとAndroidの組み合わせにも対応します。アプリの表示言語は日本語です。",
+  "lead": "一緒にいる時間をBluetoothで記録。恋人や家族や友達との日々を振り返れます。iPhoneとAndroidの組み合わせにも対応します。",
   "platforms": ["iOS", "Android"],
-  "appLanguages": ["ja"],
   "features": [
     {
       "title": "そばにいる時間を記録",
