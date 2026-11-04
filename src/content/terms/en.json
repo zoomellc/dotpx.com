@@ -1,7 +1,7 @@
 {
   "title": "Terms of Service",
-  "description": "Terms governing the services provided by zoome LLC and the rights and obligations of their users.",
-  "lead": "These Terms of Service set out the conditions for providing the Service and the rights and obligations between zoome LLC and its users. Read the entire Terms and agree to them before using the Service.",
+  "description": "Terms governing the apps provided by zoome LLC and the rights and obligations of their users.",
+  "lead": "These Terms of Service set out the conditions for using the apps provided by zoome LLC and the rights and obligations between zoome LLC and its users. Read the entire Terms and agree to them before using the apps.",
   "updated": "2026-10-31",
   "sections": [
     {
@@ -24,9 +24,8 @@
         "IP Rights means copyrights and patents and utility model rights and design rights and trademark rights and other intellectual property rights. This includes rights to obtain or apply for those rights.",
         "Posted Data means any content posted or otherwise transmitted by a User through the Service. This includes text and images and animation and other data.",
         "Company means zoome LLC.",
-        "Website means the website operated by the Company under the domain dotpx.com. If its domain name or content changes for any reason then the definition includes the changed website.",
         "User means any person or entity using the Service.",
-        "Service means any service provided by the Company to which these Terms apply. This includes the service after it is renamed or modified for any reason."
+        "Service means any app provided by the Company to which these Terms apply. This includes the app after it is renamed or modified for any reason."
       ]
     },
     {
@@ -83,7 +82,7 @@
       "title": "Article 6. Ownership of Rights",
       "ordered": true,
       "items": [
-        "All IP Rights relating to the Website and the Service are reserved by the Company or its licensors. Nothing in these Terms grants the User a license to IP Rights relating to the Website or the Service that are owned by the Company or its licensors.",
+        "All IP Rights relating to the Service are reserved by the Company or its licensors. Nothing in these Terms grants the User a license to IP Rights relating to the Service that are owned by the Company or its licensors.",
         "The User represents and warrants to the Company that the User has lawful rights to post or otherwise transmit the Posted Data and that the Posted Data does not infringe any third party's rights.",
         "The User grants the Company a worldwide non-exclusive royalty-free license that may be sublicensed and transferred to use and reproduce and distribute and create derivative works from and display and execute the Posted Data. The User also grants other Users a non-exclusive license to use and reproduce and distribute and create derivative works from and display and execute the Posted Data that the User posts or otherwise transmits through the Service.",
         "The User agrees not to exercise moral rights against the Company or any person to whom the Company has transferred or granted the relevant rights."
@@ -105,7 +104,7 @@
       "items": [
         "The Company makes no express or implied warranty that the Service is suitable for a particular purpose contemplated by the User. It does not warrant that the Service has expected functions or commercial value or accuracy or usefulness. It does not warrant that the User's use of the Service complies with laws or regulations or the internal rules of industry organizations applicable to the User. It does not warrant that the Service will be free of interruption or defects.",
         "The Company's liability for damages incurred by the User in connection with the Service shall not exceed the consideration paid by the User to the Company during the immediately preceding 12 months. The Company shall not be liable for incidental or indirect or special or future damages or lost profits under any circumstances.",
-        "The User shall address and resolve at the User's own responsibility any transactions or communications or disputes with other Users or third parties in connection with the Service or the Website."
+        "The User shall address and resolve at the User's own responsibility any transactions or communications or disputes with other Users or third parties in connection with the Service."
       ]
     },
     {
@@ -126,7 +125,7 @@
     {
       "id": "amendment",
       "title": "Article 11. Amendment",
-      "paragraphs": ["The Company may amend these Terms when it considers an amendment necessary. The Company will announce the content and effective time of an amendment on the Website or by another appropriate method or notify the User. If applicable law requires the User's consent to an amendment then the Company will obtain that consent by a method specified by the Company."]
+      "paragraphs": ["The Company may amend these Terms when it considers an amendment necessary. The Company will announce the content and effective time of an amendment through a notice in the Service or by another appropriate method or notify the User. If applicable law requires the User's consent to an amendment then the Company will obtain that consent by a method specified by the Company."]
     },
     {
       "id": "notice",
