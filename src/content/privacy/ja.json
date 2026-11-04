@@ -1,21 +1,9 @@
 {
   "title": "プライバシーポリシー",
-  "description": "dotpx.comとambientや丸と線を含むサービスにおけるzoome LLCの情報の取扱いについて説明します。",
-  "lead": "zoome LLC（以下「当社」といいます）は当社が提供するサービスにおける個人情報を含む利用者情報の取扱いについて本プライバシーポリシーを定めます。",
+  "description": "zoome LLCが提供するアプリにおける利用者情報の取扱いについて説明します。",
+  "lead": "zoome LLC（以下「当社」といいます）は当社が提供するアプリにおける個人情報を含む利用者情報の取扱いについて本プライバシーポリシーを定めます。",
   "updated": "2026-10-31",
   "sections": [
-    {
-      "id": "website",
-      "title": "このウェブサイトについて",
-      "paragraphs": [
-        "dotpx.comはGitHub Pagesで配信する静的ウェブサイトです。GitHubは安全性を確保するため訪問者のIPアドレスを記録し保存します。これらの配信に関する記録はGitHubのプライバシーステートメントに従って取り扱われます。",
-        "このウェブサイトにはアクセス解析タグを設置していません。言語を選択した場合は表示言語の設定をブラウザーのlocalStorageに保存します。ブラウザーの設定からこのサイトの保存データを消去することで削除できます。この設定は表示言語の選択に使用します。",
-        "以下の一般的な項目はサービスの機能に応じて取り扱う可能性がある情報を示します。すべての訪問者やアプリからすべての情報を取得することを意味しません。ambientと丸と線についてはそれぞれの専用項目で具体的な取扱いを説明します。"
-      ],
-      "links": [
-        { "label": "GitHubのプライバシーステートメント", "href": "https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" }
-      ]
-    },
     {
       "id": "information-collected",
       "title": "1. 収集する情報と収集方法",
@@ -58,8 +46,7 @@
       "id": "outside-transmissions",
       "title": "4. 外部送信と情報収集モジュール",
       "paragraphs": [
-        "Googleの該当する機能を利用するサービスではGoogleが利用者の端末にCookieを保存し利用者情報を蓄積して利用する場合があります。本ポリシーの一般条項ではGoogleを連携先として定めています。Googleのプライバシー情報とGoogle Analyticsのオプトアウト方法は以下のリンクをご確認ください。",
-        "Googleの機能を利用するサービスに関するこの説明はdotpx.comにGoogle Analyticsタグを設置していることを意味しません。"
+        "Googleの該当する機能を利用するサービスではGoogleが利用者の端末にCookieを保存し利用者情報を蓄積して利用する場合があります。本ポリシーの一般条項ではGoogleを連携先として定めています。Googleのプライバシー情報とGoogle Analyticsのオプトアウト方法は以下のリンクをご確認ください。"
       ],
       "links": [
         { "label": "Googleのプライバシーポリシー", "href": "https://policies.google.com/privacy?hl=ja" },

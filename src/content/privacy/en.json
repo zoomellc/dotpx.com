@@ -1,21 +1,9 @@
 {
   "title": "Privacy Policy",
-  "description": "How zoome LLC handles information for dotpx.com and its services including ambient and Circles & Lines.",
-  "lead": "zoome LLC is referred to as the Company in this Privacy Policy. This Policy describes how the Company handles user information including personal information when providing its services.",
+  "description": "How zoome LLC handles user information in its apps.",
+  "lead": "zoome LLC is referred to as the Company in this Privacy Policy. This Policy describes how the Company handles user information including personal information when providing its apps.",
   "updated": "2026-10-31",
   "sections": [
-    {
-      "id": "website",
-      "title": "About this website",
-      "paragraphs": [
-        "dotpx.com is a static website hosted on GitHub Pages. GitHub logs and stores visitors' IP addresses for security purposes. GitHub handles these hosting records under its own privacy statement.",
-        "This website does not include analytics tags. When you choose a language we save that preference in your browser's localStorage. You can remove it by clearing this website's saved data in your browser. The preference is used to select the display language.",
-        "The general categories below describe information that our services may handle depending on their features. They do not mean that every website visitor or every app provides all of this information. The sections for ambient and Circles & Lines explain their specific handling."
-      ],
-      "links": [
-        { "label": "GitHub Privacy Statement", "href": "https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" }
-      ]
-    },
     {
       "id": "information-collected",
       "title": "1. Information collected and collection methods",
@@ -58,8 +46,7 @@
       "id": "outside-transmissions",
       "title": "4. Outside transmissions and information collection modules",
       "paragraphs": [
-        "Where a service uses the applicable Google functionality Google may store cookies on a user's device and accumulate and use user information. The general policy identifies Google as an affiliated party. The links below provide Google's privacy information and its Analytics opt-out tool.",
-        "This description of services that use Google functionality does not mean that dotpx.com includes a Google Analytics tag."
+        "Where a service uses the applicable Google functionality Google may store cookies on a user's device and accumulate and use user information. The general policy identifies Google as an affiliated party. The links below provide Google's privacy information and its Analytics opt-out tool."
       ],
       "links": [
         { "label": "Google Privacy Policy", "href": "https://policies.google.com/privacy?hl=en" },
