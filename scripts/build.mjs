@@ -144,6 +144,41 @@ function product(page, language) {
 </main>`;
 }
 
+function isshoDownload() {
+  const { stores, title } = documents.issho.en;
+  const appStore = stores.find(store => store.label === 'App Store')?.href;
+  const googlePlay = stores.find(store => store.label === 'Google Play')?.href;
+  if (!appStore || !googlePlay) throw new Error('Missing issho store URLs');
+
+  const productPath = route('issho');
+  const destinations = JSON.stringify({ appStore, googlePlay, productPath }).replaceAll('<', '\\u003c');
+  return `<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>${escape(title)}</title>
+  <meta name="robots" content="noindex">
+  <link rel="canonical" href="${absolute(productPath)}">
+  <noscript><meta http-equiv="refresh" content="0; url=${productPath}"></noscript>
+  <script>
+    const destinations = ${destinations};
+    const userAgent = navigator.userAgent;
+    let destination = destinations.productPath;
+    if (navigator.userAgentData?.platform === 'Android' || /Android/i.test(userAgent)) {
+      destination = destinations.googlePlay;
+    } else if (/iPhone/i.test(userAgent)) {
+      destination = destinations.appStore;
+    }
+    location.replace(destination);
+  </script>
+</head>
+<body>
+  <a href="${productPath}">${escape(title)}</a>
+</body>
+</html>\n`;
+}
+
 function legal(page, language) {
   const data = documents[page][language];
   const common = documents.shared[language];
@@ -187,12 +222,13 @@ export async function build() {
     for (const language of languages) await emit(route(page, language), render(page, language, body(language)));
     await emit(route(page), render(page, 'en', body('en'), { auto: true }));
   }
+  await emit('/issho/dl/', isshoDownload());
   const common = documents.shared.en;
   await emit('/404.html', render('home', 'en', `<main id="main" class="shell simple-page"><h1>${escape(common.notFoundTitle)}</h1><p>${escape(common.notFoundDescription)}</p><a href="/">${escape(common.home)}</a></main>`, { noindex: true, imagePage: 'home', data: { title: common.notFoundTitle, description: common.notFoundDescription } }));
   const urls = pages.flatMap(page => languages.map(language => `<url><loc>${absolute(route(page, language))}</loc>${languages.map(code => `<xhtml:link rel="alternate" hreflang="${code}" href="${absolute(route(page, code))}"/>`).join('')}<xhtml:link rel="alternate" hreflang="x-default" href="${absolute(route(page))}"/></url>`));
   await writeFile(join(output, 'sitemap.xml'), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${urls.join('\n')}\n</urlset>\n`);
   await writeFile(join(output, 'robots.txt'), `User-agent: *\nAllow: /\n\nSitemap: ${origin}/sitemap.xml\n`);
-  console.log(`Built ${pages.length * 3 + 1} pages in dist`);
+  console.log(`Built ${pages.length * 3 + 2} pages in dist`);
 }
 
 if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) await build();
