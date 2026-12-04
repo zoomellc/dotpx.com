@@ -164,10 +164,12 @@ function isshoDownload() {
   <script>
     const destinations = ${destinations};
     const userAgent = navigator.userAgent;
+    // Safari on iPad can identify itself as a Mac in desktop browsing mode.
+    const isDesktopModeIPad = /Macintosh/i.test(userAgent) && navigator.maxTouchPoints > 1;
     let destination = destinations.productPath;
     if (navigator.userAgentData?.platform === 'Android' || /Android/i.test(userAgent)) {
       destination = destinations.googlePlay;
-    } else if (/iPhone/i.test(userAgent)) {
+    } else if (/iPhone|iPad/i.test(userAgent) || isDesktopModeIPad) {
       destination = destinations.appStore;
     }
     location.replace(destination);
